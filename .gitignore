@@ -1,0 +1,4 @@
+mlp_inference
+*.ncu-rep
+*.ptx
+*.cubin
